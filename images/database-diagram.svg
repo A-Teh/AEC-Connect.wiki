@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="1120" viewBox="0 0 1170 1120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1170" height="1120" fill="#ffffff"/>
+<text x="30" y="30" font-size="15" font-weight="600" fill="#1f2328">AEC Connect · Cloud Firestore (aecap-560c5)</text>
+<path d="M300.0,106.0 L450.0,106.0" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="330.4" y="67.0" width="89.2" height="34" fill="#ffffff"/>
+<text x="375.0" y="82.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">abbreviation</text>
+<text x="375.0" y="96.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">= subject</text>
+<text x="306" y="122" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start">1</text>
+<text x="444" y="122" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M720.0,106.0 L870.0,106.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="730.6" y="81.0" width="128.8" height="20" fill="#ffffff"/>
+<text x="795.0" y="96.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">available_tutors[]</text>
+<text x="726" y="122" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start">N</text>
+<text x="864" y="122" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M165.0,184.0 L165.0,359.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="173.0" y="261.5" width="76.0" height="20" fill="#ffffff"/>
+<text x="178.0" y="276.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="start">updated_by</text>
+<text x="159.0" y="199" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<text x="159.0" y="354" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">1</text>
+<path d="M585.0,289.0 L585.0,359.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="593.0" y="314.0" width="76.0" height="20" fill="#ffffff"/>
+<text x="598.0" y="329.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="start">course_ref</text>
+<text x="579.0" y="304" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">1</text>
+<text x="579.0" y="354" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M1005.0,163.0 L1005.0,359.0" fill="none" stroke="#8250df" stroke-width="3"/>
+<rect x="1013.0" y="251.0" width="95.8" height="20" fill="#ffffff"/>
+<text x="1018.0" y="266.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="start">subcollection</text>
+<text x="999.0" y="178" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">1</text>
+<text x="999.0" y="354" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M165.0,640.0 L165.0,836.0" fill="none" stroke="#8250df" stroke-width="3"/>
+<rect x="173.0" y="728.0" width="95.8" height="20" fill="#ffffff"/>
+<text x="178.0" y="743.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="start">subcollection</text>
+<text x="159.0" y="655" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">1</text>
+<text x="159.0" y="831" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M300.0,415.0 L450.0,415.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="327.1" y="428.0" width="95.8" height="62" fill="#ffffff"/>
+<text x="375.0" y="443.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">user_ref</text>
+<text x="375.0" y="457.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">checked_in_by</text>
+<text x="375.0" y="471.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">signed_out_by</text>
+<text x="375.0" y="485.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">changed_by</text>
+<text x="306" y="409" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start">1</text>
+<text x="444" y="409" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<path d="M300.0,618.0 L375.0,618.0 L375.0,892.0 L450.0,892.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="343.6" y="745.0" width="62.8" height="20" fill="#ffffff"/>
+<text x="375.0" y="760.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#59636e" text-anchor="middle">user_ref</text>
+<text x="306" y="612" font-size="12" font-weight="700" fill="#1f2328" text-anchor="start">1</text>
+<text x="444" y="886" font-size="12" font-weight="700" fill="#1f2328" text-anchor="end">N</text>
+<rect x="30" y="50" width="270" height="134" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="30" y="50" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">subjects</tspan></text>
+<text x="42" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">abbreviation</text>
+<text x="288" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">is_open</text>
+<text x="288" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="42" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">updated_at</text>
+<text x="288" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<text x="42" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">updated_by</text>
+<text x="288" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<rect x="450" y="50" width="270" height="239" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="450" y="50" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="462" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">courses</tspan></text>
+<text x="462" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">course_code</text>
+<text x="708" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">course_name</text>
+<text x="708" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">description</text>
+<text x="708" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">subject</text>
+<text x="708" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">is_active</text>
+<text x="708" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="462" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">is_open</text>
+<text x="708" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="462" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">has_available_tutor</text>
+<text x="708" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="462" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">available_tutors</text>
+<text x="708" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ tutors[]</text>
+<text x="462" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">availability_updated_at</text>
+<text x="708" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<rect x="870" y="50" width="270" height="113" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="870" y="50" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="882" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">tutors</tspan></text>
+<text x="882" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">name</text>
+<text x="1128" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="882" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">bio</text>
+<text x="1128" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="882" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">competencies</text>
+<text x="1128" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">list&lt;string&gt;</text>
+<rect x="30" y="359" width="270" height="281" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="30" y="359" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">users</tspan></text>
+<text x="42" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">uid</text>
+<text x="288" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">email</text>
+<text x="288" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">display_name</text>
+<text x="288" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">phone_number</text>
+<text x="288" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">student_id</text>
+<text x="288" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">integer</text>
+<text x="42" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">major</text>
+<text x="288" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="540" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">user_roles</text>
+<text x="288" y="540" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">list&lt;string&gt;</text>
+<text x="42" y="561" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">student_information</text>
+<text x="288" y="561" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">map</text>
+<text x="42" y="582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">metrics_information</text>
+<text x="288" y="582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">map</text>
+<text x="42" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">photo_url</text>
+<text x="288" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">created_time</text>
+<text x="288" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<rect x="450" y="359" width="270" height="407" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="450" y="359" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="462" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">drop_in_analytics</tspan></text>
+<text x="462" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">status</text>
+<text x="708" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">name</text>
+<text x="708" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">role</text>
+<text x="708" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">student_id</text>
+<text x="708" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">subject</text>
+<text x="708" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">section_id</text>
+<text x="708" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="540" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">competencies</text>
+<text x="708" y="540" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">list&lt;string&gt;</text>
+<text x="462" y="561" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">subject_status_at_checkin</text>
+<text x="708" y="561" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="462" y="582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">tutor_available_at_checkin</text>
+<text x="708" y="582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<text x="462" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">user_ref</text>
+<text x="708" y="603" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<text x="462" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">course_ref</text>
+<text x="708" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ courses</text>
+<text x="462" y="645" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">checked_in_time</text>
+<text x="708" y="645" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<text x="462" y="666" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">checked_in_by</text>
+<text x="708" y="666" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<text x="462" y="687" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">signed_out_time</text>
+<text x="708" y="687" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<text x="462" y="708" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">signed_out_by</text>
+<text x="708" y="708" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<text x="462" y="729" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">changed_at</text>
+<text x="708" y="729" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<text x="462" y="750" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">changed_by</text>
+<text x="708" y="750" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<rect x="870" y="359" width="270" height="134" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+<rect x="870" y="359" width="270" height="34" fill="#f6f8fa" stroke="#8250df" stroke-width="1.5"/>
+<text x="882" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e">tutors/{id}/</tspan><tspan font-weight="700">availability</tspan></text>
+<text x="882" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">dayOfWeek</text>
+<text x="1128" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="882" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">startTime</text>
+<text x="1128" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="882" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">endTime</text>
+<text x="1128" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="882" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">subject</text>
+<text x="1128" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<rect x="30" y="836" width="270" height="113" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+<rect x="30" y="836" width="270" height="34" fill="#f6f8fa" stroke="#8250df" stroke-width="1.5"/>
+<text x="42" y="858" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e">users/{id}/</tspan><tspan font-weight="700">fcm_tokens</tspan></text>
+<text x="42" y="891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">fcm_token</text>
+<text x="288" y="891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="912" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">device_type</text>
+<text x="288" y="912" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="42" y="933" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">created_at</text>
+<text x="288" y="933" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<rect x="450" y="836" width="270" height="134" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="450" y="836" width="270" height="34" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="462" y="858" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328"><tspan fill="#59636e"></tspan><tspan font-weight="700">scheduled_notifications</tspan></text>
+<text x="462" y="891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">user_ref</text>
+<text x="708" y="891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" text-anchor="end">→ users</text>
+<text x="462" y="912" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">course_code</text>
+<text x="708" y="912" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">string</text>
+<text x="462" y="933" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">scheduled_time</text>
+<text x="708" y="933" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">timestamp</text>
+<text x="462" y="954" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1f2328">notification_sent</text>
+<text x="708" y="954" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">boolean</text>
+<line x1="30" y1="1005" x2="1140" y2="1005" stroke="#d1d9e0"/>
+<path d="M30.0,1025.0 L76.0,1025.0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="86" y="1029" font-size="12" fill="#1f2328">Document reference field</text>
+<path d="M320.0,1025.0 L366.0,1025.0" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="376" y="1029" font-size="12" fill="#1f2328">Matched by value (no reference)</text>
+<path d="M610.0,1025.0 L656.0,1025.0" fill="none" stroke="#8250df" stroke-width="3"/>
+<text x="666" y="1029" font-size="12" fill="#1f2328">Subcollection (parent → child)</text>
+<text x="30" y="1055" font-size="12" fill="#1f2328"><tspan font-weight="700">1</tspan> / <tspan font-weight="700">N</tspan>: how many documents on each side.  <tspan fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">→ users</tspan>: field holds a reference to that collection.</text>
+<text x="30" y="1077" font-size="12" fill="#59636e">courses, subjects, tutors and availability fields may change when the admin page ships (TBD, end of sprint).</text>
+</svg>
