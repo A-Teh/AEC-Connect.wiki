@@ -55,7 +55,7 @@ Events are logged with logFirebaseEvent (lib/backend/firebase_analytics/analytic
 | login_complete | Log-in succeeds | variant, method (email) |
 | login | Standard Firebase log-in event | method (email), variant |
 
-In main, the variant value is read from the Remote Config parameter signInHeaderText and kept in the app state variable sAuthVariantTemp. The US1 branch moves the A/B test to the authScreen parameter.
+In main, the variant value is read from the Remote Config parameter signInHeaderText and kept in the app state variable sAuthVariantTemp. A US1 test on an authScreen parameter is designed in docs/ABTEST.md but not built on main.
 
 ### Queue and course events (US4 and US5)
 

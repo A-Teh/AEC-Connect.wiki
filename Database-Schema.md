@@ -303,4 +303,4 @@ Example document:
 }
 ```
 
-To confirm in FlutterFlow: the full list of status values (the example uses checked_in), and that drop_in_analytics has no entry in firestore.rules yet. Until a rule exists, Firestore denies all client access to it. The collection is defined on the US12 FlutterFlow branch and is not in the GitHub main export yet.
+To confirm in FlutterFlow: the full list of status values (the example uses checked_in). The repository's firestore.rules has no entry for drop_in_analytics, and the live rules differ from the repository copy (see [Backend Services](https://github.com/A-Teh/AEC-Connect/wiki/Backend-Services)). The collection is defined on the US12 FlutterFlow branch and is not in the GitHub main export yet.

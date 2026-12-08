@@ -12,7 +12,9 @@ This section describes how a person moves through AEC Connect: which screens exi
 
 - Fields: URI Email, Password, Confirm Password.
 - Rules: the email must end in @uri.edu, the password needs at least 8 characters, and both passwords must match. Errors appear under the field.
-- "Sign in with URI SSO" signs in with the URI Google account and goes straight to the dashboard.
+- "Sign in with URI SSO" signs in with Google. See the note below.
+
+> ⚠️ **Fix not merged yet ([#61](https://github.com/A-Teh/AEC-Connect/issues/61)):** the button failed because the app's web domains were not authorized in Firebase Authentication. They were added on December 8, 2026. On main, the button still goes straight to the dashboard, skipping ProfileSetup and the sign-up events, and accepts any Google account. The fix will sign out non-@uri.edu accounts with "Please use your @uri.edu account", send returning users (phone number already saved) to the dashboard, and send new users to ProfileSetup. It has not been tested end to end.
 - The "Log In" link opens UserLogin. The footer shows the AEC location (Library, Ground Floor).
 
 ### Log-in screen: UserLogin
@@ -91,7 +93,7 @@ The same flow as a table:
 | App opens | Not logged in | AccountCreation |
 | App opens | Logged in | DropInDashboard |
 | AccountCreation | Create Account succeeds | ProfileSetup |
-| AccountCreation | Continue with URI SSO | DropInDashboard |
+| AccountCreation | Sign in with URI SSO | DropInDashboard (on main; changes with #61, see the note above) |
 | AccountCreation | Log In link | UserLogin |
 | UserLogin | Log In succeeds | ProfileSetup |
 | UserLogin | Create Account link | AccountCreation |

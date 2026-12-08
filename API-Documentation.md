@@ -246,6 +246,8 @@ These have no public endpoint. They run on a schedule or when data changes.
 | sendScheduledPushNotifications | Schedule, every 5 minutes | Sends push notifications whose scheduled_time is due |
 | onUserDeleted | A user is deleted in Firebase Authentication | Deletes that user's users document |
 
+Not on main: blockNonUriAccounts (runs before a new account is created and rejects emails that are not @uri.edu) is US 17, pending deploy ([#61](https://github.com/A-Teh/AEC-Connect/issues/61)). onSubjectChanged is not on main or in the repository, and its deployment status is unknown.
+
 ### 3.3 Private API routing
 
 firebase/functions/api_manager.js contains FlutterFlow's helper for private API calls. The list of private calls (callMap) is empty, so no private API is routed through the Cloud Functions at the moment.
