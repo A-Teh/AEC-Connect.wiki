@@ -1,76 +1,84 @@
 # AEC Connect: Developer Documentation
 
-AEC Connect is a mobile and web app for the University of Rhode Island's Academic Enhancement Center (AEC). Students use it to see which courses have a drop-in tutor on shift right now. Reception staff use it to check people in and to open or close subjects. This wiki is for developers joining the project: read **Getting started** first, then the page for the area you are changing.
+## Project name
 
-> ⚠️ **About the warnings in this wiki:** a block starting with **⚠️ Unverified** marks something that hasn't been checked against the live app or Firebase project. Confirm it before relying on it, then fix the text and delete the warning. Pages marked *(planned)* don't exist yet.
+AEC Connect (FlutterFlow project ID a-e-c-direct-4n7onl, Firebase project aecap-560c5). Code: https://github.com/A-Teh/AEC-Connect
 
-## Overview
+## Contents
 
-| | |
-|---|---|
-| **Project name** | AEC Connect |
-| **Course** | CSC 305, Software Engineering (305Soft) |
-| **Repository** | [A-Teh/AEC-Connect](https://github.com/A-Teh/AEC-Connect) |
-| **FlutterFlow project** | `a-e-c-direct-4n7onl` (main), with one branch per user story |
-| **Firebase project** | `aecap-560c5` |
+| Section | What you will find |
+| --- | --- |
+| [Architecture](https://github.com/A-Teh/AEC-Connect/wiki/Architecture) | System diagram, frontend structure, backend structure |
+| [UX Flow](https://github.com/A-Teh/AEC-Connect/wiki/UX-Flow) | Screenshots of every screen and the screen-to-screen flow |
+| [Database Schema](https://github.com/A-Teh/AEC-Connect/wiki/Database-Schema) | Firestore collections, fields, data types, JSON schemas |
+| [Metrics](https://github.com/A-Teh/AEC-Connect/wiki/Metrics) | HEART framework and how each metric is collected |
+| [API Documentation](https://github.com/A-Teh/AEC-Connect/wiki/API-Documentation) | Web APIs, the AI agent, and Cloud Functions |
+| [Backend Services](https://github.com/A-Teh/AEC-Connect/wiki/Backend-Services) | Authentication, Cloud Functions, security rules, analytics, A/B tests, Remote Config |
 
-### Purpose
+## The problem
 
-Students often walk to the AEC and find that no tutor on shift covers their course. AEC Connect's goals are to:
+- Students must read a drop-in schedule spreadsheet or walk in to find out whether their subject is offered.
+- Reception must message waiting-list students by hand.
+- If nobody on shift covers a student's course, the trip to the AEC (library, ground floor) is wasted. In the team's survey, 55% of students had entered the AEC and found their course closed.
 
-* show, live, which courses have a tutor on shift;
-* point students to a tutor with *related* experience when no one covers their exact course;
-* give reception one place to check students and tutors in and out, and to open or close subjects;
-* collect drop-in data (who came, for what, and whether help was available) so the AEC can plan staffing.
+## Purpose
 
-### Brief description
+AEC Connect helps University of Rhode Island (URI) students get drop-in tutoring from the Academic Enhancement Center (AEC) without guessing who is on shift.
 
-A student signs up with a URI email, picks their courses, and lands on the **Drop-In Dashboard**. Each course card shows whether a tutor is on shift now and, if not, when one is next available. A course page lists the tutors on shift. If none match, it can ask **our AI** (built on Gemini) for tutors with related experience. Students can set an alert to be notified when a tutor becomes available. Reception staff use **Check In** to record arrivals, and **Classes** to open or close subjects and course sections.
+- Find help fast: show, for each course, whether a tutor is working right now and when one is next available.
+- Cut the wait: let students join a drop-in queue from their phone.
+- Widen the match: when no tutor covers a course, point students to tutors with related experience.
+- Measure what works: track sign-up, queue use and satisfaction in Google Analytics, and A/B test key screens.
 
-### Main features
+## Brief description
 
-* **Live course availability:** a scheduled Cloud Function marks each course `has_available_tutor` from tutor shifts and competencies.
-* **Course page:** the tutors on shift for a course, and the next time a tutor is available.
-* **Related-tutor matching (AI):** our AI ranks on-shift tutors by how close their experience is to the student's course.
-* **Course alerts:** push notifications through Firebase Cloud Messaging.
-* **Reception check-in (US 12):** check students and tutors in and out, with a live "Here now" count.
-* **Open and close classes:** reception closes a subject or one section, and every course card updates.
-* **Profile setup:** phone number, student ID and courses, validated before saving.
-* **Admin management (TBD):** an admin page for adding and editing tutors, courses and subjects. Due at the end of this sprint.
+AEC Connect is a mobile and web app for drop-in tutoring at URI's AEC. It has two sides. Students sign up with a URI email, set up a profile (name, major, year, student ID, phone number and up to 3 courses), then search a dashboard of course cards. Each card shows "Available Now" or "Currently Unavailable", the tutors on shift, the next opening, and a Notify Me button when no one is working. Reception staff switch to a reception view where they check students in and out, see live capacity for each subject, and open or close subjects. Tutors have profile pages that list their subject competencies.
 
-### Technologies used
+## Main features
 
-| Layer | Technology |
-|---|---|
-| Frontend | FlutterFlow, Flutter, Dart 3 |
-| Authentication | Firebase Authentication (email and password, Google) |
-| Database | Cloud Firestore |
-| Server code | Cloud Functions for Firebase (Node.js): Firestore trigger and scheduled jobs |
-| Notifications | Firebase Cloud Messaging |
-| AI | Firebase AI Logic (Gemini Developer API) |
-| Experiments and metrics | Google Analytics for Firebase, Remote Config, A/B Testing |
-| Other Firebase | App Check, Performance Monitoring, Storage |
-| External API | URI course catalog (Kuali) |
+| Feature | What it does | User story |
+| --- | --- | --- |
+| Account creation and log-in | URI email and password sign-up, a URI SSO button, log-in, and log-out | US1, US2 |
+| Profile setup | Students fill in their profile after first sign-in | US1 |
+| Course dashboard (Golden Path) | "Find Your Course" search and subject filter chips over course cards | US4 |
+| Tutor availability | Each card shows who is on shift now and the next available time. A scheduled Cloud Function keeps course availability current | US3, US4 |
+| Join Queue | Student joins the drop-in queue for a course | US4 |
+| Tutor profiles | Tutor page with bio and subject competencies | US4 |
+| Notify Me | Student asks to be told when a course has a tutor on shift (push notification) | US3 |
+| AI tutor matching | "Find a Tutor with Related Experience" when no tutor covers a course. An AI agent (Vic) suggests the closest on-shift tutors | US5 |
+| Reception check-in and check-out | Reception looks a student up by name or student ID and checks them in or out of the AEC | US12 |
+| Live capacity per subject | Reception and students see how many students are in each subject out of its maximum (for example MTH 2/3, CSC full, PHY closed) | US12 |
+| Open and close subjects | Reception turns a subject or a single course on or off for students | US12 |
+| Push reminders | Scheduled notification reminders through Firebase Cloud Messaging | US3 |
+| In-app ratings | Ease-of-sign-up rating after first sign-up, and a periodic app rating | US1 |
+| Analytics and A/B tests | Custom events in Google Analytics, experiments through Remote Config | US1, US4, US5 |
 
-> ⚠️ **Unverified:** the *Other Firebase* row and the Node.js runtime for Cloud Functions haven't been checked against the Firebase console or `pubspec.yaml`.
+## Technologies used
 
-## Using this wiki
+| Layer | Technology | Used for |
+| --- | --- | --- |
+| App framework | Dart, Flutter, FlutterFlow | Pages, components, action flows, and custom Dart code |
+| Platforms | Android, iOS, Web | One codebase generated by FlutterFlow (the AI feature is Android only for now) |
+| Authentication | Firebase Authentication | Email and password sign-up and log-in, Google sign-in for the URI SSO button |
+| Database | Cloud Firestore | users, courses, tutors with availability, shifts, scheduled_notifications, drop_in_analytics |
+| Backend code | Firebase Cloud Functions (Node 22) | Course availability updates, scheduled reminders, push notifications |
+| Messaging | Firebase Cloud Messaging | Push notifications |
+| Analytics | Google Analytics 4 through Firebase Analytics | Custom events and user metrics |
+| Experiments | Firebase Remote Config and A/B Testing | Sign-in screen test and related-tutor test |
+| AI | AI agent configured in FlutterFlow (Vic) | Related-tutor suggestions. Works on Android only at the moment |
+| Abuse protection | Firebase App Check | Blocks requests that do not come from the real app, because the AI costs money for every request |
+| Monitoring | Firebase Performance Monitoring | App performance data |
+| External API | URI course catalog (Kuali) | Course titles and codes in profile setup |
+| Version control | FlutterFlow branches, GitHub (A-Teh/AEC-Connect) | Feature branches merged into main, code exported to GitHub |
 
-**Getting started**
-* [Project Overview](Overview) is the original overview from November, including the GA4 and sign-in A/B test status. ⚠️ *It predates **Notify Me**; its Join Queue button has since been replaced.*
-* [Development Setup](Development-Setup) explains how to get FlutterFlow, Firebase and the CLI working, and how branches are used. *(planned)*
+## Source repositories and other documents
 
-**How the app is built**
-* [Architecture](Architecture) shows how the app, Firebase and the Cloud Functions fit together.
-* [UX Flow](UX-Flow) has screenshots, the main user paths and the screen-to-screen flow chart.
-* [Database Schema](Database-Schema) covers every Firestore collection, its fields and its JSON Schema.
+- Code: https://github.com/A-Teh/AEC-Connect. The firebase folder holds Cloud Functions and security rules. The lib folder holds the generated Flutter app.
+- Other project documents are in the repository's docs folder: ABTEST.md, METRICS.md, PERSONAS.md, TESTCASES.md, BUSINESSPLAN.md.
 
-**Server side**
-* [API Documentation](API-Documentation) covers the external APIs and Cloud Functions: inputs, outputs and authentication.
-* [Backend Services](Backend-Services) covers Auth, Cloud Functions, security rules, analytics, Remote Config and A/B tests.
+## Getting oriented in five minutes
 
-**Measuring the app**
-* [Metrics](Metrics) maps the HEART framework to the events the app logs. *(planned)*
-
-**Feature deep dives**
-* [Check-In System](Check-In-System) explains how reception check-in, sign-out and the "Here now" count work. *(planned)*
+1. Read [Architecture](https://github.com/A-Teh/AEC-Connect/wiki/Architecture) for the big picture.
+2. Open [UX Flow](https://github.com/A-Teh/AEC-Connect/wiki/UX-Flow) to see how a student moves through the app.
+3. Use [Database Schema](https://github.com/A-Teh/AEC-Connect/wiki/Database-Schema) when you change data.
+4. Use [Backend Services](https://github.com/A-Teh/AEC-Connect/wiki/Backend-Services) when something changes without user action, for example a course flipping to "available".
