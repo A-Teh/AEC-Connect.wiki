@@ -55,7 +55,7 @@ The database holds the collections described in [Database Schema](https://github
 
 Security rules are in firebase/firestore.rules and firebase/storage.rules.
 
-> ⚠️ **Warning:** the live Firestore rules differ from the repository copy. The Firestore table and notes below describe the repository copy, not what is deployed. Do not deploy the repository's firestore.rules until the two have been reconciled.
+> ⚠️ **Warning:** the live Firestore rules differ from the repository copy.
 
 | Collection | Read | Create | Update | Delete |
 | --- | --- | --- | --- | --- |
